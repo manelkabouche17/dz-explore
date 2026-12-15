@@ -1,0 +1,31 @@
+flowchart LR
+  Visitor([Visitor])
+  Tourist([Tourist])
+  Admin([Administrator])
+
+  subgraph System["DZ Explore - Tourism Website"]
+    UC1([Browse destinations])
+    UC2([Search destinations])
+    UC3([Filter by category])
+    UC4([View destination details])
+    UC5([Submit tour booking])
+    UC6([View booking confirmation])
+    UC7([Cancel reservation])
+    UC8([Add destination])
+    UC9([Delete destination])
+    UC10([View all reservations])
+  end
+
+  Visitor --- UC1
+  Visitor --- UC2
+  Visitor --- UC3
+  Visitor --- UC4
+  Tourist --- UC1
+  Tourist --- UC2
+  Tourist --- UC4
+  Tourist --- UC5
+  Tourist --- UC6
+  Tourist --- UC7
+  Admin --- UC8
+  Admin --- UC9
+  Admin --- UC10
